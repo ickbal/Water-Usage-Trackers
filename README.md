@@ -31,3 +31,16 @@ in `src/fixture_module/entity` begins with `package fixture_module.entity;`.
 
 `src/app` is reserved for the entry point, `src/common` for shared code,
 and `test` for tests.
+
+## Run the standalone demos
+
+Use a Java 8 or newer JDK. In IntelliJ, open one of these classes and
+run its `main` method:
+
+- `goal_module.demo.GoalDemo` opens the Goals menu.
+- `fixture_module.demo.FixtureDemo` prints sample fixture records.
+- `alert_module.demo.AlertDemo` checks a sample reading against a limit.
+
+The Analytics service takes fixture records and returns a monthly report
+through `AnalyticsService.createMonthlyReport`. The included view prints
+the report.
