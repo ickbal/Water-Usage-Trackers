@@ -17,11 +17,17 @@ Student Management System example. Each module has four packages:
 | Alert and Notification Simulation | `src/alert_module` |
 | Tariff and Billing Configuration | `src/billing_module` |
 
-`src/app` is for the entry point and main menu, `src/common` is for code
-shared by modules, and `test` is for tests. Empty folders have a
-`.gitkeep` file so they appear in GitHub.
+## Add your module
 
-In IntelliJ IDEA, open the repository folder and select a project JDK.
-Java files go under the matching package path. For example, a file in
-`src/household_module/entity` begins with
-`package household_module.entity;`.
+Add your entire module folder directly under `src`. For example, the
+Fixture Usage owner adds `fixture_module` so it becomes
+`src/fixture_module`. Include its `entity`, `service`, `controller` and
+`view` subfolders in the same commit. The `src/.gitkeep` file keeps the
+starting folder visible.
+
+Open the cloned repository folder in IntelliJ IDEA and select a project
+JDK. Java package declarations follow the folder path. For example, a file
+in `src/fixture_module/entity` begins with `package fixture_module.entity;`.
+
+`src/app` is reserved for the entry point, `src/common` for shared code,
+and `test` for tests.
