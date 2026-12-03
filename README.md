@@ -1,33 +1,41 @@
 # Water Usage Trackers
 
-Java console group assignment. The source layout follows the lecturer's
-Student Management System example. Each module has four packages:
+A Java 8 console application for recording household water usage. The group
+modules keep their original files and package declarations. The combined app
+starts at `src/app/WaterTrackerApp.java`.
 
-- `entity` for the data classes
-- `service` for rules and operations
-- `controller` for menu choices and coordination
-- `view` for prompts and output
+## Run in IntelliJ
 
-| Module | Source folder |
-| --- | --- |
-| Household | `src/household_module` |
-| Household Fixture Usage | `src/fixture_module` |
-| Water-Saving Goal-Setting | `src/goal_module` |
-| Analytics and Reporting Engine | `src/analytics_module` |
-| Alert and Notification Simulation | `src/alert_module` |
-| Tariff and Billing Configuration | `src/billing_module` |
+1. Open the repository folder in IntelliJ IDEA.
+2. Choose a JDK 8 or newer under **File → Project Structure → Project**.
+3. Open `src/app/WaterTrackerApp.java` and run its `main` method.
 
-## Add your module
+The IntelliJ source roots select the active module folders used by the
+combined app.
 
-Add your entire module folder directly under `src`. For example, the
-Fixture Usage owner adds `fixture_module` so it becomes
-`src/fixture_module`. Include its `entity`, `service`, `controller` and
-`view` subfolders in the same commit. The `src/.gitkeep` file keeps the
-starting folder visible.
+## Run from a macOS or Linux terminal
 
-Open the cloned repository folder in IntelliJ IDEA and select a project
-JDK. Java package declarations follow the folder path. For example, a file
-in `src/fixture_module/entity` begins with `package fixture_module.entity;`.
+From the repository folder:
 
-`src/app` is reserved for the entry point, `src/common` for shared code,
-and `test` for tests.
+```sh
+bash build.sh --run
+```
+
+To build an executable JAR, run `bash build.sh`. It creates
+`out/WaterUsageTrackers.jar`. The build uses an installed JDK and needs
+no external Java libraries.
+
+## Try the menus
+
+1. Choose **Household** and register a home. Note its ID, such as `HH001`.
+2. In **Fixture Usage**, select that household ID and enter a dated shower,
+   toilet or appliance record.
+3. In **Analytics and Reports**, select the same ID and month to see the
+   total, daily average and estimated bill. For the current month, Household
+   also shows the linked fixture usage.
+4. Use **Water-Saving Goals** to set a goal and enter actual usage, as in the
+   supplied Goals module. Use **Alert Simulation** to compare recorded monthly
+   usage with the limits you enter.
+
+The application starts with an empty session. Entries and goals are kept
+in memory until you exit.

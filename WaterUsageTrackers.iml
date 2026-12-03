@@ -3,8 +3,19 @@
   <component name="NewModuleRootManager" inherit-compiler-output="true">
     <exclude-output />
     <content url="file://$MODULE_DIR$">
-      <sourceFolder url="file://$MODULE_DIR$/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/src/app" isTestSource="false" packagePrefix="app" />
+      <sourceFolder url="file://$MODULE_DIR$/src/common" isTestSource="false" packagePrefix="common" />
+      <sourceFolder url="file://$MODULE_DIR$/src/household_module" isTestSource="false" packagePrefix="household_module" />
+      <sourceFolder url="file://$MODULE_DIR$/src/analytics_module" isTestSource="false" packagePrefix="analytics_module" />
+      <sourceFolder url="file://$MODULE_DIR$/src/goal_module" isTestSource="false" packagePrefix="Goal_Module" />
+      <sourceFolder url="file://$MODULE_DIR$/src/alert_module" isTestSource="false" packagePrefix="alert_module" />
+      <sourceFolder url="file://$MODULE_DIR$/src/fixture_module/controller" isTestSource="false" packagePrefix="controller" />
+      <sourceFolder url="file://$MODULE_DIR$/src/fixture_module/entity" isTestSource="false" packagePrefix="entity" />
+      <sourceFolder url="file://$MODULE_DIR$/src/fixture_module/service" isTestSource="false" packagePrefix="service" />
+      <sourceFolder url="file://$MODULE_DIR$/src/fixture_module/utilities" isTestSource="false" packagePrefix="utilities" />
+      <sourceFolder url="file://$MODULE_DIR$/src/fixture_module/view" isTestSource="false" packagePrefix="view" />
       <sourceFolder url="file://$MODULE_DIR$/test" isTestSource="true" />
+      <excludeFolder url="file://$MODULE_DIR$/out" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
