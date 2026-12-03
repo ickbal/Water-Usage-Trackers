@@ -1,10 +1,10 @@
 package analytics_module.service;
 
 import analytics_module.entity.UsageReport;
-import fixture_module.entity.ApplianceFixture;
-import fixture_module.entity.ShowerFixture;
-import fixture_module.entity.ToiletFixture;
-import fixture_module.entity.WaterUsageRecord;
+import entity.ApplianceFixture;
+import entity.ShowerFixture;
+import entity.ToiletFixture;
+import entity.WaterUsageRecord;
 
 import java.time.LocalDate;
 import java.util.List;
