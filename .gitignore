@@ -1,0 +1,8 @@
+out/
+build/
+*.class
+*.jar
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/shelf/
+.DS_Store
